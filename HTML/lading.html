@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HomeMakers Connect</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    :root {
+      --primary-bg: #ffe8f0;
+      --accent: #ff6f61;
+    }
+    body {
+      font-family: system-ui, -apple-system,Segoe UI,Roboto,sans-serif;
+      background: #faf8fc;
+    }
+    .hero {
+      background: linear-gradient(135deg, #ffe8f0 0%, #fff6f9 100%);
+      border-radius: 16px;
+    }
+    .category-card {
+      border-radius: 12px;
+      transition: transform .2s;
+    }
+    .category-card:hover {
+      transform: scale(1.03);
+    }
+    .seller-card {
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    }
+    .badge-verified {
+      background: #28a745;
+      color: #fff;
+      font-size: 0.6rem;
+      padding: 4px 8px;
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">HomeMakers Connect</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">How it Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Top Sellers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-outline-primary me-2" href="login.html">Login</a>
+            <a class="btn btn-primary" href="register.html">Register</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row align-items-center hero p-4">
+        <div class="col-lg-6">
+          <h1 class="display-6 fw-bold">Empowering Women, Connecting Homes</h1>
+          <p class="lead">Showcase homemade products. Buy directly from verified home entrepreneurs. Simple, trusted, local.</p>
+          <div class="d-flex gap-2">
+            <a href="register.html" class="btn btn-lg btn-primary">Start Selling</a>
+            <a href="#" class="btn btn-lg btn-outline-secondary">Shop Now</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <!-- Placeholder image -->
+          <img src="https://via.placeholder.com/400x300?text=Women+Selling" alt="Women entrepreneurs" class="img-fluid rounded">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="py-5">
+    <div class="container">
+      <h3 class="mb-4">Browse by Category</h3>
+      <div class="row g-3">
+        <div class="col-sm-6 col-md-4 col-lg-2">
+          <div class="card category-card p-3 text-center">
+            <div class="fs-4 mb-2">🎂</div>
+            <div>Cakes</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-2">
+          <div class="card category-card p-3 text-center">
+            <div class="fs-4 mb-2">🫒</div>
+            <div>Pickles</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-2">
+          <div class="card category-card p-3 text-center">
+            <div class="fs-4 mb-2">🪔</div>
+            <div>Oils</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-2">
+          <div class="card category-card p-3 text-center">
+            <div class="fs-4 mb-2">🎨</div>
+            <div>Art & Crafts</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-2">
+          <div class="card category-card p-3 text-center">
+            <div class="fs-4 mb-2">🥥</div>
+            <div>Coconut Crafts</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-2">
+          <div class="card category-card p-3 text-center">
+            <div class="fs-4 mb-2">🧴</div>
+            <div>Homemade</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="py-5 bg-white">
+    <div class="container">
+      <h3 class="mb-4">How It Works</h3>
+      <div class="row text-center g-4">
+        <div class="col-md-3">
+          <div class="p-3 border rounded">
+            <div class="fs-1 text-primary">1</div>
+            <div class="fw-bold">Register</div>
+            <div>Seller or buyer creates account</div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="p-3 border rounded">
+            <div class="fs-1 text-primary">2</div>
+            <div class="fw-bold">List Products</div>
+            <div>Sellers upload their homemade items</div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="p-3 border rounded">
+            <div class="fs-1 text-primary">3</div>
+            <div class="fw-bold">Order</div>
+            <div>Customers browse & place order</div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="p-3 border rounded">
+            <div class="fs-1 text-primary">4</div>
+            <div class="fw-bold">Earn</div>
+            <div>Sellers get paid & grow</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Sellers -->
+  <section class="py-5">
+    <div class="container">
+      <h3 class="mb-4">Top Rated Sellers</h3>
+      <div class="row g-3">
+        <!-- Example seller card -->
+        <div class="col-md-4">
+          <div class="card seller-card p-3">
+            <div class="d-flex align-items-center mb-2">
+              <div class="me-3">
+                <img src="https://via.placeholder.com/60" alt="seller" class="rounded-circle" />
+              </div>
+              <div>
+                <div class="fw-bold">Meena's Homemade Pickles <span class="badge-verified">Verified</span></div>
+                <div class="text-muted small">Madurai, Tamil Nadu</div>
+              </div>
+            </div>
+            <div>
+              ★★★★☆ (4.5) - 120 reviews
+            </div>
+          </div>
+        </div>
+        <!-- Repeat similar cards -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 bg-light mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between">
+      <div>
+        <h6 class="fw-bold">HomeMakers Connect</h6>
+        <p class="small mb-1">One platform for home-based women sellers.</p>
+        <p class="small">© 2025 All rights reserved.</p>
+      </div>
+      <div>
+        <h6 class="fw-bold">Follow</h6>
+        <div class="d-flex gap-2">
+          <span class="small">Instagram</span>
+          <span class="small">YouTube</span>
+          <span class="small">Facebook</span>
+        </div>
+      </div>
+      <div>
+        <h6 class="fw-bold">Support</h6>
+        <p class="small mb-1">help@homemakersconnect.com</p>
+        <p class="small">+91 12345 67890</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

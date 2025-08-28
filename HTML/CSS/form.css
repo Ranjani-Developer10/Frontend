@@ -1,0 +1,50 @@
+*{
+    margin:0;
+    padding:0;
+    
+
+}
+body{
+    display:flex;
+    justify-content: center;
+    border: 1px solid black;
+}
+
+
+.form_container{
+    padding:30px;
+    width: 300px;
+    margin:20px;
+    border-radius: 40px;
+    background-color: aqua;
+}
+
+.form{
+ display: flex;
+ flex-direction: column;
+ padding: 10px;
+}
+
+.form label{
+    margin-bottom:10px;
+    font-weight:bold;
+}
+
+.form input{
+    padding:10px;
+    border:1px solid black;
+
+}
+
+.button{
+    width:100%;
+    padding:10px;
+    border:center;
+    background-color:gray;
+    color:green;
+    font-weight:bold;
+}
+.select{
+    padding: 10px;
+    font-weight: bold;
+    }

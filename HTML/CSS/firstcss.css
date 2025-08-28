@@ -1,0 +1,28 @@
+.h1{
+   font-family:"arial";
+   color:brown;
+   padding-block:20px;
+   border:2px solid black;
+   width:200;
+}
+.model{
+	padding:5px;
+	margin:5px;
+	border:5px solid green;
+	width:900px;
+	height:auto;
+	background:white;
+	color:darkblue;
+	border-radius:30px;
+}
+#paragraph{
+	padding:10px;
+	margin:10px;
+	border:2px solid black;
+	width:700px;
+	height:auto;
+	color:darkred;
+	background:skyblue;
+	border-radius:10px;
+	font-family:arial;
+}
